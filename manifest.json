@@ -1,0 +1,26 @@
+{
+  "name": "Fruit Catchers — DenisCorp",
+  "short_name": "Fruit Catchers",
+  "description": "Лови фрукты и овощи, делай соки и салаты. Создатель: DenisCorp.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1410",
+  "theme_color": "#22a559",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
